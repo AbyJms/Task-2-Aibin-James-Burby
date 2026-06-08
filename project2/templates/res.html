@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Encryption Result</title>
+
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+
+  <body>
+    <div class="container result-container">
+      <h1>Encryption Result</h1>
+
+      <div class="result-box">
+        <h3>Original Message</h3>
+
+        <p>{{ original }}</p>
+      </div>
+
+      <div class="result-box">
+        <h3>Encrypted Message</h3>
+
+        <p>{{ encrypted }}</p>
+      </div>
+
+      <div class="result-box">
+        <h3>Decrypted Message</h3>
+
+        <p>{{ decrypted }}</p>
+      </div>
+
+      <a href="/" class="back-btn"> Encrypt Another Message </a>
+    </div>
+  </body>
+</html>

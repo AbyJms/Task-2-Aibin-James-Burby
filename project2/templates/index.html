@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Caesar Cipher Encryptor</title>
+
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Caesar Cipher Encryptor</h1>
+
+      <p class="subtitle">Encrypt and Decrypt messages using Caesar Cipher</p>
+
+      <form action="/res.html" method="POST">
+        <label>Message</label>
+
+        <textarea
+          name="message"
+          rows="5"
+          placeholder="Enter your message..."
+          required
+        ></textarea>
+
+        <label>Shift Key</label>
+
+        <input type="number" name="shift" min="1" max="25" value="3" required />
+
+        <button type="submit">Encrypt Message</button>
+      </form>
+    </div>
+  </body>
+</html>
